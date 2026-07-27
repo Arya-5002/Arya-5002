@@ -77,22 +77,12 @@ https://github.com/Arya-5002/Netflix-Data-Analysis
 
 ✔ SQL
 
-⬜ Power BI
+✔ Power BI
 
-⬜ Machine Learning
-
----
-
-## 🎯 2026 Goals
-
-- Build 6+ Data Analytics Projects
-- Master SQL
-- Learn Power BI
-- Learn Machine Learning
-- Contribute to Open Source
-- Secure a Data Analytics Internship
+✔ Machine Learning
 
 ---
+
 
 ## 📂 Featured Projects
 
@@ -110,15 +100,6 @@ Skills Used:
 
 ---
 
-### 📈 Upcoming Projects
-
-- Sales Data Analysis
-- Customer Churn Analysis
-- Retail Analytics Dashboard
-- Power BI Dashboard
-- Machine Learning Projects
-
----
 
 ## 📫 Connect With Me
 
@@ -126,10 +107,10 @@ GitHub:
 https://github.com/Arya-5002
 
 LinkedIn:
-(Add your LinkedIn once created)
+https://www.linkedin.com/in/arya-bhattacharjee-78a77926a/
 
 Email:
-(Add your email if you're comfortable sharing it)
+bhattacharjeearya448@gmail.com
 
 ---
 
